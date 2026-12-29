@@ -1,7 +1,5 @@
 # Machine Learning in Finance II: Final Project
-**Authors:** 
-Monika Gołąb 449696 
-Igor Bąk 454200
+**Authors:** Monika Gołąb 449696 & Igor Bąk 454200
 
 ---
 
