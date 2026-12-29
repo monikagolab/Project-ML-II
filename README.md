@@ -38,12 +38,19 @@ The objective is to apply machine learning techniques to two real-world predicti
 ## 4. Project Structure
 
 ```text
-Machine-Learning-in-Finance-II/
+Project-ML-II/
 │
 ├── README.md
 │
-├── Classification/
-│   └── classification.ipynb
+├── dataset_Classification/
+│   └── ...
+│   └── ...
 │
-└── Regression/
-    └── regression.ipynb
+└── dataset_Regression/
+│   └── ...
+│   └── ...
+│
+└── classification.ipynb
+│
+│
+└── regression.ipynb
