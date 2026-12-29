@@ -15,21 +15,28 @@ The objective is to apply machine learning techniques to two real-world predicti
 
 ## 2. Classification: Flight Delay Prediction
 
-**Objective:** 
+**Objective:** Predict whether a flight will arrive at its destination at least 15 minutes late.
+
+The task is formulated as a **binary classification problem**, where the target variable indicates whether a flight experienced an arrival delay.
 
 ### Models Used
-
+- CatBoost
+  
 ### Evaluation Metrics
 
 ---
 
 ## 3. Regression: Flight Price Prediction
 
-**Objective:**
+**Objective:** Predict the ticket price of a domestic flight based on its characteristics.
+
+The task is formulated as a **regression problem**, where the target variable is the flight ticket price.
 
 ### Models Used
+- LightGBM
 
 ### Evaluation Metrics
+- RMSE
 
 ---
 
