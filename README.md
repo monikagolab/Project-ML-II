@@ -33,10 +33,24 @@ The task is formulated as a **binary classification problem**, where the target 
 The task is formulated as a **regression problem**, where the target variable is the flight ticket price.
 
 ### Models Used
-- LightGBM
+
+- Baseline (average price of the cabin class)
+-  LightGBM
+-  Neural Network (TBD)
 
 ### Evaluation Metrics
 - RMSE
+- MAE
+- MAPE
+- R²
+
+### Results (test set)
+
+| Model | R² | RMSE (INR) | MAE (INR) | MAPE |
+|---|---|---|---|---|
+| Baseline | 0.880 | 7,879 | 4,889 | 43.7% |
+| LightGBM | 0.990 | 2,324 | 1,097 | 6.7% |
+| Neural Network | – | – | – | – |
 
 ---
 
